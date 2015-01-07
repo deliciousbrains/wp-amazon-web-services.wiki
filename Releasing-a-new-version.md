@@ -1,0 +1,14 @@
+- [ ] Grunt for assets
+- [ ] Update .pot file
+- [ ] Bump version in readme.txt, 
+- [ ] Bump version in php file header
+- [ ] Bump version in AWS meta global
+- [ ] Update version of supported addons where necessary in AWS meta global
+- [ ] Update changelog with commits for this version
+- [ ] Merge branch into `master` 
+- [ ] Merge branch into `develop`
+- [ ] Release version to wp.org
+- [ ] Create tag for new version and push tag
+- [ ] Create release on [GitHub](https://help.github.com/articles/creating-releases/)
+- [ ] Download latest .zip from wp.org and add binary to release
+- [ ] Tweet about it
